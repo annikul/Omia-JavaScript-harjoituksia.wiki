@@ -12,7 +12,7 @@ määrittelemätön/tuntematon | undefined null
 ## Muuttujat
 
 
-## Arimeettiset operaattorit???
+## Operaattorit
 
 Operaattori | Esimerkki
 ---|---
@@ -35,7 +35,7 @@ info.length
 - Pidempiä merkkijonoja voidaan muodostaan yhdistelemällä lyhyempiä. Lausekkeessa voi olla mukana muuttujia sekä lukuja.
 ```javascript
 let name = 'Lenni';   //name on muuttuja jolle on annettu arvo Lenni (aina ensikisi let sitten muuttuja ja muuttujan arvo)
-console.log('Koiran nimi on: ' + name);  //Tämä on lauseke joka sisältää muuttujan name jonka arvo on Lenni
+console.log('Koiran nimi on: ' + name);  //console.log on funktio  muuttujan name jonka arvo on Lenni
 ```
 
 ## Vertailu operaattori
@@ -44,16 +44,16 @@ console.log('Koiran nimi on: ' + name);  //Tämä on lauseke joka sisältää mu
 Vertailuoperaattori | Esimerkki
 ---|---
 <(pienempi kuin) | 2 < 2
->(suurempi kuin) | -1 > 0
+\>(suurempi kuin) | -1 > 0
 <=(pienempi tai yhtäsuuri kuin) | 20 <= 2
->=(suurempi tai yhtäsuuri kuin) | -1 >= -1
+\>=(suurempi tai yhtäsuuri kuin) | -1 >= -1
 ==(yhtäsuuri) | 90 == "90"
 ===(yhtäsuuri ja samaa tyyppiä) | 90 ===900/10
 !=(erisuuri) | 2 != 10
 
 ## Ehtolause
 
-- Lyhyt ehtolause.
+### Lyhyt ehtolause.
 - Alustetaan ensin muuttujat a ja b. Jos vertailu a > b saa arvon true, palautuu "kissa" muuten "koira"
 ??????????????
 ```javascript
