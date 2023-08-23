@@ -34,7 +34,7 @@ info.length
 
 - Pidempiä merkkijonoja voidaan muodostaan yhdistelemällä lyhyempiä. Lausekkeessa voi olla mukana muuttujia sekä lukuja.
 ```javascript
-let name = 'Lenni';   //name on muuttuja jolle on annettu arvo Lenni
+let name = 'Lenni';   //name on muuttuja jolle on annettu arvo Lenni (aina ensikisi let sitten muuttuja ja muuttujan arvo)
 console.log('Koiran nimi on: ' + name);  //Tämä on lauseke joka sisältää muuttujan name jonka arvo on Lenni
 ```
 
@@ -50,6 +50,32 @@ Vertailuoperaattori | Esimerkki
 ==(yhtäsuuri) | 90 == "90"
 ===(yhtäsuuri ja samaa tyyppiä) | 90 ===900/10
 !=(erisuuri) | 2 != 10
+
+## Ehtolause
+
+- Lyhyt ehtolause.
+- Alustetaan ensin muuttujat a ja b. Jos vertailu a > b saa arvon true, palautuu "kissa" muuten "koira"
+??????????????
+```javascript
+let a = 10;
+let b = 9;
+a > b ? 'kissa' : 'koira';
+```
+
+- Jos tosihaarassa pitää suorittaa enemmän koodia, on parempi käyttää if-else-rakennetta (aaltosulkujen sisään voi laittaa useita rivejä koodia ns. koodilohko)
+
+```javascript
+let a = 10;
+let b = 9;
+if(a > b){
+    "kissa"
+    } else {
+      "koira"
+      }
+
+console.log (a > b)
+```
+
 
 
 
