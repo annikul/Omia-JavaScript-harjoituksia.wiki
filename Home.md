@@ -1,6 +1,6 @@
 # JavaScript
 
-### Tietotyypit
+## Tietotyypit
 
 Tietotyyppi | Esimerkki
 ---|---
@@ -9,10 +9,10 @@ merkkijono (string ) | 'koira' tai "kissa"
 totuusarvo (boolean) | true tai false
 määrittelemätön/tuntematon | undefined null
 
-### Muuttujat
+## Muuttujat
 
 
-### Arimeettiset operaattorit???
+## Arimeettiset operaattorit???
 
 Operaattori | Esimerkki
 ---|---
@@ -25,7 +25,12 @@ Operaattori | Esimerkki
 
 - Laskujärjestys = sulut, potenssi, kertolasku & jakolasku, lisäys & vähennys
 
-### Merkkijono
+## Merkkijono
+
+- Merkkijonon pituuden saa selvillä.
+```javascript
+info.length
+```
 
 - Pidempiä merkkijonoja voidaan muodostaan yhdistelemällä lyhyempiä. Lausekkeessa voi olla mukana muuttujia sekä lukuja.
 ```javascript
@@ -33,6 +38,18 @@ let name = 'Lenni';   //name on muuttuja jolle on annettu arvo Lenni
 console.log('Koiran nimi on: ' + name);  //Tämä on lauseke joka sisältää muuttujan name jonka arvo on Lenni
 ```
 
+## Vertailu operaattori
+- Käytetään usein ehtolauseissa. Vertailuoperaatio palauttaa totuusarvon (true/false)
+
+Vertailuoperaattori | Esimerkki
+---|---
+<(pienempi kuin) | 2 < 2
+>(suurempi kuin) | -1 > 0
+<=(pienempi tai yhtäsuuri kuin) | 20 <= 2
+>=(suurempi tai yhtäsuuri kuin) | -1 >= -1
+==(yhtäsuuri) | 90 == "90"
+===(yhtäsuuri ja samaa tyyppiä) | 90 ===900/10
+!=(erisuuri) | 2 != 10
 
 
 
