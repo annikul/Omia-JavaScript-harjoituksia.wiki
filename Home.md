@@ -55,27 +55,33 @@ Vertailuoperaattori | Esimerkki
 
 ### Lyhyt ehtolause.
 - Alustetaan ensin muuttujat a ja b. Jos vertailu a > b saa arvon true, palautuu "kissa" muuten "koira"
-??????????????
 ```javascript
 let a = 10;
 let b = 9;
-a > b ? 'kissa' : 'koira';
+let kumpi = a > b ? 'kissa' : 'koira';
+console.log(kumpi);
 ```
-
-- Jos tosihaarassa pitää suorittaa enemmän koodia, on parempi käyttää if-else-rakennetta (aaltosulkujen sisään voi laittaa useita rivejä koodia ns. koodilohko)
+Ohjelma tulostaa: (koska a on isompi kuin b)
+```
+kissa
+```
+- Jos tosihaarassa pitää suorittaa enemmän koodia, on parempi käyttää if-else-rakennetta (aaltosulkujen sisään voi laittaa useita rivejä koodia ns. koodilohko) Muuten sama kuin yläpuolella mutta if-else rakenteella
 
 ```javascript
 let a = 10;
 let b = 9;
 if(a > b){
-    "kissa"
+    kumpi = "kissa"
     } else {
-      "koira"
+    kumpi = "koira"
       }
 
-console.log (a > b)
+console.log(kumpi);
 ```
-
+Ohjelma tulostaa:
+```
+kissa
+```
 
 
 
